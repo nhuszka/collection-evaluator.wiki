@@ -4,7 +4,7 @@ A Java-based learning application. Its purpose is to evaluate Java collections' 
 
 ## Usage
 
-java CollectionEvaluator <interface> <number_of_elements>
+java CollectionEvaluator _interface_ _number_of_elements_
 
 Parameters:
 * interface: It should be "map" or "queue". Controls which collection will be evaluated.
